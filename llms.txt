@@ -1,0 +1,28 @@
+# 邢皓
+> 美声男高音 × AI 开发者：香港中文大学（深圳）音乐学院音乐表演（美声方向）本科在读，同时修读人工智能学院 AI 开发方向课程，探索 AI 与音乐的结合。
+
+网站：https://lucienxing.github.io/
+
+## 关于我
+
+- [关于我](index.html#about)：美声男高音，自幼学习音乐，曾学习圆号与作曲，高中开始学习美声和流行演唱。
+- 教育经历：香港中文大学（深圳）音乐学院 · 音乐表演专业（美声方向）· 本科在读；香港中文大学（深圳）人工智能学院 · AI 开发方向 · 修读课程。
+- 兴趣与方向：声乐表演、音乐科技、AI 开发。
+
+## 音乐经历
+
+- [获奖经历](index.html#honors)：声乐与钢琴奖项。
+- [演出经历](index.html#performances)：音乐剧、音乐会、晚会与节目、公益演出。
+- [影像](index.html#media)：学校声乐考试现场视频，中国艺术歌曲《春花秋月何时了》。
+- [师友](index.html#people)：7 张合照与人物关系说明。
+
+## AI 项目
+
+- 页面当前未单列 AI 项目或项目详情。
+- [关于我](index.html#about)：页面上与 AI 开发相关的内容为人工智能学院 AI 开发方向 · 修读课程，以及“探索 AI 与音乐的结合”。
+
+## 联系方式
+
+- [联系](index.html#contact)：邮箱 xinghao0415@gmail.com
+- GitHub：https://github.com/LucienXING
+- Bilibili：https://space.bilibili.com/416163520
